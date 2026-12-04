@@ -22,15 +22,6 @@ A tiny menu-bar app for Macs with Apple silicon. A little runner lives next to y
 when your Mac is calm, jogs when it's busy and sprints when something is draining the battery.
 Click it to see exactly where the power is going.
 
-## Why
-
-- **Power at a glance.** The runner's pace follows how much power your whole Mac is drawing, so a
-  runaway app shows up without opening anything.
-- **Find the drain.** The menu lists the five apps using the most energy, in watts. Helper
-  processes count toward the app they work for, so a browser's many helpers show as one browser.
-- **Know how long you've got.** Time left on battery, or time to full on a charger, at the current rate.
-- **Barely there.** Usually 0.2 to 0.5 in Activity Monitor's Energy tab with the menu closed.
-
 ## Install
 
 Needs a Mac with Apple silicon (M1 or later) running macOS 26 or later.
@@ -51,6 +42,15 @@ Or download `Trot.zip` from [Releases](https://github.com/arisommer/trot/release
 and move Trot to Applications. Trot isn't notarized by Apple, so the first time macOS will block it:
 open **System Settings → Privacy & Security** and click **Open Anyway**. Homebrew skips that step
 for you.
+
+## Why
+
+- **Power at a glance.** The runner's pace follows how much power your whole Mac is drawing, so a
+  runaway app shows up without opening anything.
+- **Find the drain.** The menu lists the five apps using the most energy, in watts. Helper
+  processes count toward the app they work for, so a browser's many helpers show as one browser.
+- **Know how long you've got.** Time left on battery, or time to full on a charger, at the current rate.
+- **Barely there.** Usually 0.2 to 0.5 in Activity Monitor's Energy tab with the menu closed.
 
 ## First run
 
