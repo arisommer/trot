@@ -14,10 +14,6 @@
   <img src="https://img.shields.io/badge/price-free-111522" alt="Free">
 </p>
 
-<p align="center">
-  <img src="docs/hero.png" width="880" alt="Trot's runner in a Mac menu bar with its menu open: 12 W for the whole Mac, a two-minute chart and the five apps using the most energy">
-</p>
-
 A tiny menu-bar app for Macs with Apple silicon. A little runner lives next to your clock: it walks
 when your Mac is calm, jogs when it's busy and sprints when something is draining the battery.
 Click it to see exactly where the power is going.
