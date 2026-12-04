@@ -26,11 +26,9 @@ Click it to see exactly where the power is going.
 
 Needs a Mac with Apple silicon (M1 or later) running macOS 26 or later.
 
-**Download:** get [Trot.dmg](https://trotbar.vercel.app/download.html), open it and drag Trot onto
-the Applications folder. Trot isn't notarized by Apple, so the first time you open it macOS says
-"Apple could not verify Trot is free of malware". Click **Done**, open **System Settings → Privacy &
-Security**, scroll down and click **Open Anyway**, then confirm with your password. You only do this
-once. The [download page](https://trotbar.vercel.app/download.html) shows each step.
+**Download:** [Trot.dmg](https://trotbar.vercel.app/Trot.dmg), open it and drag Trot to Applications.
+If your Mac won't open it the first time (Trot isn't registered with Apple's paid developer program
+yet), click **Done**, then **System Settings → Privacy & Security → Open Anyway**. Only once.
 
 **With [Homebrew](https://brew.sh)** (no warning), paste this into Terminal:
 
