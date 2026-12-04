@@ -15,7 +15,8 @@ brew install arisommer/trot/trot
 ```
 
 Or download `Trot.zip` from [Releases](https://github.com/arisommer/trot/releases), unzip it and move
-Trot to Applications.
+Trot to Applications. Trot isn't notarized by Apple, so the first time macOS will block it: open
+System Settings → Privacy & Security and click **Open Anyway**. Homebrew skips that step for you.
 
 ## Remove
 
