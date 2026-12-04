@@ -26,7 +26,13 @@ Click it to see exactly where the power is going.
 
 Needs a Mac with Apple silicon (M1 or later) running macOS 26 or later.
 
-With [Homebrew](https://brew.sh), paste this into Terminal:
+**Download:** get [Trot.dmg](https://trotbar.vercel.app/download.html), open it and drag Trot onto
+the Applications folder. Trot isn't notarized by Apple, so the first time you open it macOS says
+"Apple could not verify Trot is free of malware". Click **Done**, open **System Settings → Privacy &
+Security**, scroll down and click **Open Anyway**, then confirm with your password. You only do this
+once. The [download page](https://trotbar.vercel.app/download.html) shows each step.
+
+**With [Homebrew](https://brew.sh)** (no warning), paste this into Terminal:
 
 ```bash
 brew tap arisommer/trot https://github.com/arisommer/trot
@@ -38,10 +44,12 @@ Trot into `/Applications`. Homebrew checks the download's SHA-256 fingerprint ag
 [`Casks/trot.rb`](Casks/trot.rb) and refuses it if a single byte differs. Update with
 `brew upgrade`.
 
-Or download `Trot.zip` from [Releases](https://github.com/arisommer/trot/releases/latest), unzip it
-and move Trot to Applications. Trot isn't notarized by Apple, so the first time macOS will block it:
-open **System Settings → Privacy & Security** and click **Open Anyway**. Homebrew skips that step
-for you.
+**No Homebrew?** This line does the same job, checks the same fingerprint, needs no password and
+skips the warning too:
+
+```bash
+curl -fsSL https://trotbar.vercel.app/install.sh | bash
+```
 
 ## Why
 
