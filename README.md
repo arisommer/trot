@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/arisommer/trot/releases/latest"><img src="https://img.shields.io/github/v/release/arisommer/trot?label=release&color=CC7A5C" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/macOS-26%2B-111522?logo=apple&logoColor=white" alt="macOS 26 or later">
+  <img src="https://img.shields.io/badge/macOS-26%2B-111522" alt="macOS 26 or later">
   <img src="https://img.shields.io/badge/Apple%20silicon-M1%20or%20later-111522" alt="Apple silicon">
   <img src="https://img.shields.io/badge/Homebrew-brew%20install%20trot-111522?logo=homebrew&logoColor=white" alt="Homebrew">
   <img src="https://img.shields.io/badge/price-free-111522" alt="Free">
@@ -116,3 +116,7 @@ move Trot from Applications to the Trash.
 ## What's new
 
 Each version's changes are on the [Releases](https://github.com/arisommer/trot/releases) page.
+
+---
+
+<sub>Apple, Mac, MacBook, macOS and Apple silicon are trademarks of Apple Inc., registered in the U.S. and other countries. Trot is an independent app, not made by or affiliated with Apple.</sub>
