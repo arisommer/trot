@@ -6,6 +6,8 @@
 
 <p align="center"><strong>Your Mac's power, running in the menu bar.</strong></p>
 
+<p align="center"><a href="https://trotbar.vercel.app">trotbar.vercel.app</a></p>
+
 <p align="center">
   <a href="https://github.com/arisommer/trot/releases/latest"><img src="https://img.shields.io/github/v/release/arisommer/trot?label=release&color=CC7A5C" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/macOS-26%2B-111522" alt="macOS 26 or later">
@@ -17,6 +19,8 @@
 A tiny menu-bar app for Macs with Apple silicon. A little runner lives next to your clock: it walks
 when your Mac is calm, jogs when it's busy and sprints when something is draining the battery.
 Click it to see exactly where the power is going.
+
+<p align="center"><a href="https://trotbar.vercel.app"><img src="docs/banner.png" alt="The Trot website: a MacBook screen with Trot's menu open under the little runner, and a slider that changes the watts"></a></p>
 
 ## Install
 
